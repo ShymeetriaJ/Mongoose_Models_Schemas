@@ -1,4 +1,3 @@
-// Connect to MongoDB and handle the promise
 require('dotenv').config();
 const mongoose = require('mongoose');
 
